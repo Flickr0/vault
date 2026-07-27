@@ -1,0 +1,29 @@
+name: vault
+description: VAULT - Premium Password Manager
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/spotify.svg
+    - assets/github.svg
+    - assets/discord.svg
+    - assets/paypal.svg
+    - assets/dropbox.svg
+    - assets/Apple_logo.svg
+    - assets/apple_black.svg
+    - assets/google-icon.svg
+    - assets/netflix.svg
